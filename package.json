@@ -1,0 +1,16 @@
+{
+  "name": "cf-workers-d1-kv-rate-limit-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "migrate:local": "wrangler d1 execute d1_kv_rate_limited_api --local --file=./schema.sql",
+    "migrate:remote": "wrangler d1 execute d1_kv_rate_limited_api --file=./schema.sql"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250525.0",
+    "typescript": "^5.5.2",
+    "wrangler": "^4.0.0"
+  }
+}

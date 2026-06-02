@@ -1,0 +1,20 @@
+name = "d1-kv-rate-limited-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+compatibility_flags = ["nodejs_compat"]
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "d1_kv_rate_limited_api"
+# database_id is set automatically by the Deploy button.
+# For manual deploy: run `wrangler d1 create d1_kv_rate_limited_api` and paste the id here.
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "RATE_LIMIT"
+# id is set automatically by the Deploy button.
+# For manual deploy: run `wrangler kv namespace create RATE_LIMIT` and paste the id here.
+id = "00000000000000000000000000000000"
